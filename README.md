@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-scene.gif" width="100%" alt="A rainy neon night scene made for Sent1nelX" />
+<img src="./assets/profile-scene-no-name.gif" width="100%" alt="A rainy neon night scene without text" />
 
 ### Turning curiosity into things that work.
 
