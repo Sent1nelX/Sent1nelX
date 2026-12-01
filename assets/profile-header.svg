@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title">
+  <title id="title">Sent1nelX profile header</title>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080B14" />
+      <stop offset="0.56" stop-color="#17152B" />
+      <stop offset="1" stop-color="#082B31" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F1D49A" />
+      <stop offset="1" stop-color="#79E8DC" />
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E8C98A" />
+      <stop offset="0.5" stop-color="#A78BFA" />
+      <stop offset="1" stop-color="#67E8D2" />
+    </linearGradient>
+    <radialGradient id="aura" cx="1000" cy="150" r="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6556D9" stop-opacity="0.46" />
+      <stop offset="0.52" stop-color="#13B8A6" stop-opacity="0.18" />
+      <stop offset="1" stop-color="#0B1420" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#D9E4F5" stroke-opacity="0.055" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="26" fill="url(#background)" />
+  <rect width="1200" height="320" rx="26" fill="url(#grid)" />
+  <circle cx="1000" cy="150" r="220" fill="url(#aura)" />
+
+  <path d="M735 -16C840 47 844 94 787 142C731 190 777 261 908 337" fill="none" stroke="#A78BFA" stroke-opacity="0.12" stroke-width="1.5" />
+  <path d="M821 -18C903 43 913 98 861 148C808 199 848 267 968 340" fill="none" stroke="#67E8D2" stroke-opacity="0.12" stroke-width="1.5" />
+
+  <rect x="70" y="72" width="4" height="176" rx="2" fill="url(#accent)" />
+  <text x="108" y="164" fill="#F6F5FA" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="76" font-weight="700" letter-spacing="-2">Sent1nelX</text>
+  <path d="M110 199H494" stroke="url(#line)" stroke-width="2" stroke-linecap="round" opacity="0.9" />
+  <circle cx="508" cy="199" r="3" fill="#76E8D7" />
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="972" cy="156" rx="178" ry="64" transform="rotate(-24 972 156)" stroke="#B4A5FF" stroke-opacity="0.48" stroke-width="1.5" />
+    <ellipse cx="972" cy="156" rx="150" ry="86" transform="rotate(37 972 156)" stroke="#66E8D7" stroke-opacity="0.35" stroke-width="1.5" />
+    <path d="M858 93L969 154L1077 87M969 154L1091 219M969 154L858 228M969 154L1036 258" stroke="url(#line)" stroke-opacity="0.64" stroke-width="1.5" />
+    <circle cx="969" cy="154" r="24" fill="#12192A" fill-opacity="0.8" stroke="#B4A5FF" stroke-opacity="0.7" stroke-width="1.5" />
+    <circle cx="858" cy="93" r="6" fill="#E8C98A" stroke="#F9E8C2" stroke-opacity="0.6" />
+    <circle cx="1077" cy="87" r="5" fill="#75E8D7" stroke="#C6FFF5" stroke-opacity="0.5" />
+    <circle cx="1091" cy="219" r="6" fill="#B4A5FF" stroke="#E7E2FF" stroke-opacity="0.55" />
+    <circle cx="858" cy="228" r="5" fill="#75E8D7" stroke="#C6FFF5" stroke-opacity="0.5" />
+    <circle cx="1036" cy="258" r="4" fill="#E8C98A" stroke="#F9E8C2" stroke-opacity="0.6" />
+    <circle cx="969" cy="154" r="4" fill="#F8F6FF" />
+  </g>
+
+  <circle cx="1142" cy="58" r="2" fill="#F1D49A" opacity="0.75" />
+  <circle cx="1121" cy="280" r="2" fill="#67E8D2" opacity="0.65" />
+  <circle cx="782" cy="275" r="2" fill="#A78BFA" opacity="0.7" />
+</svg>
